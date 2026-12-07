@@ -1,11 +1,16 @@
-"""Write the Christmas Day Bitcoin call entry text to /output/entry.txt."""
+"""Write the Christmas Day Bitcoin call entry text to /output/entry.txt.
+
+Title: Christmas Day Call: $52,000 After the Flush
+"""
 
 from pathlib import Path
 
+TITLE = "Christmas Day Call: $52,000 After the Flush"
+
 ENTRY_TEXT = (
     "BTC is near $47,095 on 7 Dec after plunging from above $61,000 to "
-    "$40,782 on 6 Dec, the lowest since Jan 2024 and ~two-thirds below "
-    "Oct 2025's $126,000+ record. This looks like a forced flush: $4.34B "
+    "$40,782 on 6 Dec, the lowest since Jan 2024 and about two-thirds below "
+    "Oct 2025's $126,000+ record. That pattern looks like a forced flush: $4.34B "
     "liquidated Saturday, 85.5% longs, 14-day RSI 13.2, neutral weekend "
     "funding\u2014crowded longs are largely gone. The drag is real: US spot "
     "ETFs lost $535.7M on 4 Dec and ~$1.8B in five sessions; quantum fears "
